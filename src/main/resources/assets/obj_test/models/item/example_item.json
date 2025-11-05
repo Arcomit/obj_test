@@ -1,0 +1,9 @@
+{
+  "loader": "neoforge:obj",
+  "model": "obj_test:models/obj/example_item.obj",
+  "flip_v": true,
+  "textures": {
+    "example_item": "obj_test:item/example_item"
+  }
+}
+
